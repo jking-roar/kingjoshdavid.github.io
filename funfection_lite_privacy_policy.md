@@ -1,14 +1,14 @@
 **Privacy Policy**
 
-Effective date: April 8th, 2026
+Effective date: December 3, 2026
 
-The Funfection Lite app collects a username that is provided by the user.
+The Funfection Lite app collects a username and may use seeds provided by the user to create or identify viruses.
 
 **How data is used**
-The username is stored locally on the user’s device and is used for in-app identification.
+The username is stored locally on the user’s device and is used for in-app identification. User-provided seeds are used by the app to generate or identify viruses.
 
 **Data sharing**
-The username may be shared with other users **only when explicitly initiated by the user**, such as through NFC or invite code features.
+The username and virus data may be shared with other users only when explicitly initiated by the user, such as through NFC or invite code features. Shared virus data may include a user-provided seed associated with that virus.
 No data is transmitted to external servers.
 
 **Third-party services**
