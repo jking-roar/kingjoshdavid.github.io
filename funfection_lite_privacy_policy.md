@@ -31,7 +31,7 @@ When you explicitly share a virus through NFC, a QR code, an invite link, or ano
 
 When someone opens a hosted invite link at funfection.kingjoshdavid.com, the browser requests a URL that contains the share code from the site's host, GitHub Pages, before opening the app. GitHub states that it logs visitors' IP addresses to protect the security of GitHub Pages sites. GitHub may therefore receive the invite URL and its share code, as well as the visitor's IP address. GitHub handles this information under its [General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Funfection Lite does not control GitHub's processing or retention of that information.
 
-The app does not sell user data or use it for advertising. Apart from Android/Google system backup and the GitHub Pages invite-link flow described above, the app does not send app data to a developer-operated server or another service provider.
+The app does not sell user data or use it for advertising. It does not send app data to a developer-operated server. Android/Google backup, GitHub Pages invite-link requests, and any messaging, email, or other service you choose to send a share code may process the relevant information under their own privacy practices.
 
 ## Retention and deletion
 
