@@ -21,4 +21,4 @@ This app does not knowingly collect personal information beyond the username des
 This policy may be updated if app functionality changes.
 
 **Contact**
-kingjoshdavid@gmail.com
+atreysdev@gmail.com
